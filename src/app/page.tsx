@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ContestHomePopup } from "@/components/ContestHomePopup";
+import { JanuaryGreetingPopup } from "@/components/JanuaryGreetingPopup";
 import { CtaLink } from "@/components/CtaLink";
 import { HeroSalonBackdrop } from "@/components/HeroSalonBackdrop";
 import { JsonLd } from "@/components/JsonLd";
@@ -8,6 +9,8 @@ import { NoticesSection } from "@/components/NoticesSection";
 import { SponsorsHomeSection } from "@/components/SponsorsHomeSection";
 import { organizationJsonLd } from "@/lib/seo";
 import {
+  HERO_TITLE_EN,
+  HERO_TITLE_KO,
   SITE_NAME_EN,
   SITE_NAME_KO,
   SITE_TAGLINE_EN,
@@ -19,12 +22,13 @@ export default function HomePage() {
     <>
       <JsonLd data={organizationJsonLd()} />
       <ContestHomePopup />
+      <JanuaryGreetingPopup />
 
       <section className="hero" aria-label="소개">
         <HeroSalonBackdrop />
         <div className="hero__vignette" aria-hidden />
         <div className="hero__content">
-          <p className="hero__eyebrow">Literary Salon · 문학의 방</p>
+          <p className="hero__eyebrow">{SITE_NAME_EN}</p>
           <div className="hero__logo">
             <Image
               src="/logo.png"
@@ -36,15 +40,16 @@ export default function HomePage() {
             />
           </div>
           <h1 className="hero__brand">{SITE_NAME_KO}</h1>
-          <p className="hero__en">{SITE_NAME_EN}</p>
+          <p className="hero__headline">{HERO_TITLE_KO}</p>
+          <p className="hero__en">{HERO_TITLE_EN}</p>
           <p className="hero__tagline">{SITE_TAGLINE_KO}</p>
           <p className="hero__tagline-en">{SITE_TAGLINE_EN}</p>
           <div className="hero__ctas">
-            <CtaLink href="/join" variant="primary">
-              가입하기
+            <CtaLink href="/about" variant="primary">
+              지회 소개 보기
             </CtaLink>
-            <CtaLink href="/events" variant="ghost">
-              행사 안내
+            <CtaLink href="/boards" variant="ghost">
+              회원 작품 읽기
             </CtaLink>
           </div>
         </div>

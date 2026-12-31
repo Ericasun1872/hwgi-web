@@ -442,6 +442,13 @@ img {
   inset: 0;
 }
 
+.hero__visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(16, 12, 8, 0.28);
+}
+
 .hero__scene {
   position: absolute;
   inset: 0;
@@ -478,8 +485,8 @@ img {
   animation: rise 0.9s ease both;
   background: linear-gradient(
     180deg,
-    rgba(28, 22, 16, 0.28) 0%,
-    rgba(18, 16, 22, 0.4) 100%
+    rgba(22, 16, 12, 0.46) 0%,
+    rgba(14, 12, 18, 0.58) 100%
   );
   border: 1px solid rgba(232, 216, 154, 0.28);
   box-shadow:
@@ -489,10 +496,9 @@ img {
 }
 
 .hero__eyebrow {
-  margin: 0 0 1.35rem;
+  margin: 0 0 1.15rem;
   font-size: 0.78rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
+  letter-spacing: 0.06em;
   color: var(--gold-soft);
 }
 
@@ -542,36 +548,49 @@ img {
 }
 
 .hero__brand {
-  margin: 0 0 0.85rem;
+  margin: 0 0 0.45rem;
   font-family: var(--font-display), serif;
-  font-size: clamp(2.15rem, 5.6vw, 3.7rem);
-  font-weight: 600;
-  line-height: 1.18;
+  font-size: clamp(2.05rem, 5.2vw, 3.45rem);
+  font-weight: 700;
+  line-height: 1.2;
   letter-spacing: -0.03em;
   color: var(--gold);
   text-shadow: 0 2px 28px rgba(0, 0, 0, 0.35);
 }
 
+.hero__headline {
+  margin: 0 auto 0.35rem;
+  max-width: 34rem;
+  font-family: var(--font-display), serif;
+  font-size: clamp(1.05rem, 2.3vw, 1.35rem);
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--paper);
+}
+
 .hero__en {
-  margin: 0 0 1.35rem;
-  font-size: clamp(0.86rem, 2vw, 1.05rem);
-  letter-spacing: 0.08em;
+  margin: 0 auto 1.05rem;
+  max-width: 34rem;
+  font-size: clamp(0.86rem, 1.8vw, 1rem);
+  line-height: 1.45;
+  letter-spacing: 0.02em;
   color: var(--gold-soft);
   opacity: 0.92;
 }
 
 .hero__tagline {
   margin: 0 auto 0.45rem;
-  max-width: 28rem;
-  font-size: clamp(1.08rem, 2.4vw, 1.35rem);
-  line-height: 1.6;
+  max-width: 36rem;
+  font-size: clamp(0.98rem, 1.8vw, 1.08rem);
+  line-height: 1.7;
   color: var(--paper);
 }
 
 .hero__tagline-en {
-  margin: 0 auto 1.85rem;
-  max-width: 28rem;
+  margin: 0 auto 1.45rem;
+  max-width: 36rem;
   font-size: 0.92rem;
+  line-height: 1.6;
   color: rgba(247, 243, 235, 0.72);
 }
 
@@ -2606,6 +2625,22 @@ img {
 .contest-home-popup__hint .en {
   display: block;
   margin-top: 0.2rem;
+}
+
+.january-greeting-popup__panel {
+  width: min(94vw, 32rem);
+}
+
+.january-greeting-popup__body {
+  white-space: pre-line;
+}
+
+.january-greeting-popup__sign {
+  margin: 1.15rem 0 0;
+  color: var(--navy);
+  font-family: var(--font-display), serif;
+  font-size: 1.02rem;
+  text-align: right;
 }
 
 @media (max-width: 700px) {

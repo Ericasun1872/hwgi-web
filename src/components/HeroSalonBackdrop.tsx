@@ -3,10 +3,10 @@
 import { useEffect, useState } from "react";
 
 const SCENES = [
-  "/hero-salon-1.svg",
-  "/hero-salon-2.svg",
-  "/hero-salon-3.svg",
-  "/hero-salon-4.svg",
+  { src: "/hero-salon-1.jpg", position: "center center" },
+  { src: "/hero-salon-2.jpg", position: "center 42%" },
+  { src: "/hero-salon-3.jpg", position: "72% center" },
+  { src: "/hero-salon-4.jpg", position: "36% center" },
 ] as const;
 
 const INTERVAL_MS = 7000;
@@ -23,15 +23,18 @@ export function HeroSalonBackdrop() {
 
   return (
     <div className="hero__visual" aria-hidden>
-      {SCENES.map((src, i) => (
+      {SCENES.map((scene, i) => (
         <div
-          key={src}
+          key={scene.src}
           className={
             i === index
               ? "hero__scene is-active"
               : "hero__scene"
           }
-          style={{ backgroundImage: `url("${src}")` }}
+          style={{
+            backgroundImage: `url("${scene.src}")`,
+            backgroundPosition: scene.position,
+          }}
         />
       ))}
     </div>

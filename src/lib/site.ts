@@ -4,9 +4,13 @@ import type { Metadata } from "next";
 export const SITE_NAME_KO = "한국작가회의 미주지회";
 export const SITE_NAME_EN = "Writers Association of Korea — USA Chapter";
 export const SITE_TAGLINE_KO =
-  "사람이 쓰는 글 모임이 되고자 합니다.";
+  "한국작가회의 미주지회는 미주 땅에서 모국어로 사유하고 창작하는 작가들의 열린 문학 공동체입니다.";
 export const SITE_TAGLINE_EN =
-  "A gathering of writing that remains human.";
+  "The Writers Association of Korea — USA Chapter is an open literary community of writers contemplating and creating in their mother tongue across the Americas.";
+
+export const HERO_TITLE_KO = "바다를 건너온 언어, 문학으로 피어나다";
+export const HERO_TITLE_EN =
+  "Languages Across the Ocean, Blooming into Literature";
 
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||

@@ -21,7 +21,7 @@ const body = Noto_Serif_KR({
 
 export const metadata: Metadata = buildMetadata({
   description:
-    "한국작가회의 미주지회 — 문학 모임, 공모전, 행사 안내와 회원 작품 게시판. Writers Association of Korea USA Chapter.",
+    "한국작가회의 미주지회는 미주 땅에서 모국어로 사유하고 창작하는 작가들의 열린 문학 공동체입니다. Writers Association of Korea — USA Chapter.",
   path: "/",
 });
 
