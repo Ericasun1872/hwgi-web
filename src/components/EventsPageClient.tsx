@@ -4,7 +4,6 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AdminEventsPanel } from "@/components/AdminEventsPanel";
 import { EventCard } from "@/components/EventCard";
-import { EventMemories } from "@/components/EventMemories";
 import { useAuth } from "@/components/AuthProvider";
 import { listChapterEventsClient } from "@/lib/admin-content";
 import { isPastEvent } from "@/lib/event-status";
@@ -107,7 +106,6 @@ export function EventsPageClient({ initialEvents }: Props) {
       ) : null}
 
       <EventGroups events={events} />
-      <EventMemories />
     </>
   );
 }

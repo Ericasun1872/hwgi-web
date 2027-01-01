@@ -3420,8 +3420,7 @@ img {
 
 .section-heading small,
 .board-previews h2 small,
-.notice-list h3 small,
-.event-memories h3 small {
+.notice-list h3 small {
   display: block;
   margin-top: 0.25rem;
   font-family: var(--font-body), serif;
@@ -3562,26 +3561,6 @@ img {
     max-height: 94vh;
     padding: 1.25rem 1rem 1rem;
   }
-}
-
-.event-memory-photos {
-  display: grid;
-  gap: 0.75rem;
-  margin: 0 0 1rem;
-  padding: 0;
-  list-style: none;
-}
-
-.event-memory-photos img {
-  width: 100%;
-  height: auto;
-}
-
-.event-memories h3 {
-  margin: 0 0 0.65rem;
-  font-family: var(--font-display), serif;
-  font-size: 1.35rem;
-  color: var(--navy);
 }
 
 .home-notices-wrap,
