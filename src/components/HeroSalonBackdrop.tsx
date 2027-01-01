@@ -3,10 +3,10 @@
 import { useEffect, useState } from "react";
 
 const SCENES = [
-  { src: "/hero-salon-1.jpg", position: "center center" },
-  { src: "/hero-salon-2.jpg", position: "center 42%" },
-  { src: "/hero-salon-3.jpg", position: "72% center" },
-  { src: "/hero-salon-4.jpg", position: "36% center" },
+  { src: "/hero-spring-2.jpg", position: "center 42%" },
+  { src: "/hero-summer-4.jpg", position: "36% center" },
+  { src: "/hero-autumn-3.jpg", position: "72% center" },
+  { src: "/hero-winter-1.jpg", position: "center center" },
 ] as const;
 
 const INTERVAL_MS = 7000;

@@ -14,7 +14,7 @@ import {
   SITE_NAME_EN,
   SITE_NAME_KO,
   SITE_TAGLINE_EN,
-  SITE_TAGLINE_KO,
+  SITE_TAGLINE_KO_LINES,
 } from "@/lib/site";
 
 export default function HomePage() {
@@ -42,7 +42,11 @@ export default function HomePage() {
           <h1 className="hero__brand">{SITE_NAME_KO}</h1>
           <p className="hero__headline">{HERO_TITLE_KO}</p>
           <p className="hero__en">{HERO_TITLE_EN}</p>
-          <p className="hero__tagline">{SITE_TAGLINE_KO}</p>
+          <p className="hero__tagline">
+            {SITE_TAGLINE_KO_LINES.map((line) => (
+              <span key={line}>{line}</span>
+            ))}
+          </p>
           <p className="hero__tagline-en">{SITE_TAGLINE_EN}</p>
           <div className="hero__ctas">
             <CtaLink href="/about" variant="primary">

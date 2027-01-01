@@ -5,6 +5,10 @@ export const SITE_NAME_KO = "한국작가회의 미주지회";
 export const SITE_NAME_EN = "Writers Association of Korea — USA Chapter";
 export const SITE_TAGLINE_KO =
   "한국작가회의 미주지회는 미주 땅에서 모국어로 사유하고 창작하는 작가들의 열린 문학 공동체입니다.";
+export const SITE_TAGLINE_KO_LINES = [
+  "한국작가회의 미주지회는 미주 땅에서 모국어로 사유하고 창작하는",
+  "작가들의 열린 문학 공동체입니다.",
+] as const;
 export const SITE_TAGLINE_EN =
   "The Writers Association of Korea — USA Chapter is an open literary community of writers contemplating and creating in their mother tongue across the Americas.";
 
